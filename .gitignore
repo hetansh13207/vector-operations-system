@@ -1,0 +1,8 @@
+data.csv
+data1.csv
+__pycache__/
+venv/
+.venv/
+accounts.csv
+
+
